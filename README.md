@@ -143,6 +143,7 @@
 - [Apadāna (Legends of the Buddhist Saints)](http://apadanatranslation.org/) - Complete translation of six hundred autobiographical poems ascribed to the accomplished Buddhas and Arahants of the early Buddhist community.
 - [dhammadāna](http://dhammadana.org/) - Learn about the Buddha's original teachings in French, English, Italian, Burmese, and Japanese.
 - [Dhammapada](http://www.accesstoinsight.org/tipitaka/kn/dhp/dhp.intro.budd.html) - Short verses that summarize the essential principles of the Buddha's teachings.
+- [Dhammatools](https://dhammatools.com/) - Free, no-account site with all 423 Dhammapada verses in Pali and English (Bhikkhu Sujato's CC0 translation via SuttaCentral), with a verse of the day and a complete-text page.
 - [Parallel Reading of the Dhammapada](http://myweb.ncku.edu.tw/~lsn46/tipitaka/sutta/khuddaka/dhammapada/dhp-contrast-reading/dhp-contrast-reading-en/) - Read and compare multiple versions of the Dhammapada side-by-side.
 - [Sādhu!](https://www.dhamma.ru/sadhu/) - World directory of physical locations and websites.
 - [SuttaCentral](https://suttacentral.net/) - Early Buddhist texts, translations, and parallels in many languages.
